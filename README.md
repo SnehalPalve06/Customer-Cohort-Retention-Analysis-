@@ -185,12 +185,12 @@ Businesses can investigate why some customer cohorts have lower repeat purchasin
 ├── cohort_retention_analysis.sql
 │
 ├── data/
-│   ├── customers.xlsx
-│   ├── orders.xlsx
-│   ├── order_items.xlsx
-│   ├── product_sales_analysis.xlsx
-│   ├── customer_spending_analysis.xlsx
-│   └── cohort_retention_analysis.xlsx
+│   ├── customers.csv
+│   ├── orders.csv
+│   ├── order_items.csv
+│   ├── product_sales_analysis.csv
+│   ├── customer_spending_analysis.csv
+│   └── cohort_retention_analysis.csv
 │
 └── screenshots/
     └── cohort_retention_analysis.png
